@@ -1,0 +1,59 @@
+{
+  "cookies": [
+    {
+      "name": "_lr_hb_-gguljt%2Fdashboard",
+      "value": "{%22heartbeat%22:1797746642116}",
+      "domain": "abi-testing-dojo-demo.azurewebsites.net",
+      "path": "/",
+      "expires": 1797833042,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "_lr_tabs_-gguljt%2Fdashboard",
+      "value": "{%22recordingID%22:%226-01a2920c-cb9e-75be-9bc7-8bc8017aeeba%22%2C%22sessionID%22:0%2C%22lastActivity%22:1797746643566%2C%22hasActivity%22:false%2C%22clearsIdentifiedUser%22:false%2C%22confirmed%22:true}",
+      "domain": "abi-testing-dojo-demo.azurewebsites.net",
+      "path": "/",
+      "expires": 1797833043,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    }
+  ],
+  "origins": [
+    {
+      "origin": "https://abi-testing-dojo-demo.azurewebsites.net",
+      "localStorage": [
+        {
+          "name": "lang",
+          "value": "en"
+        },
+        {
+          "name": "token",
+          "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJodHRwOi8vc2NoZW1hcy54bWxzb2FwLm9yZy93cy8yMDA1LzA1L2lkZW50aXR5L2NsYWltcy9zaWQiOiIxIiwiQ29tcGFueUlkIjoiMSIsIkF1eCI6ImVOQWVMc0tXbDJvajdxS3VwN3RzdFdQZmtxZFdhZUsxVUZnS0tQNk45cTNpMTNSK2Q0TytSQnViSTlnTllKWjhoSTZMM2pCMGZOVTdpbFUxQmZkVVl3QTZ1SWxlc1RzYzNwWU5rZz09IiwiVVJMIjoiaHR0cHM6Ly9hYmktdGVzdGluZy1kb2pvLWFyLWRlbW8uYXp1cmV3ZWJzaXRlcy5uZXQvYXBpLyIsImh0dHA6Ly9zY2hlbWFzLm1pY3Jvc29mdC5jb20vd3MvMjAwOC8wNi9pZGVudGl0eS9jbGFpbXMvcm9sZSI6WyJDb2xsZWN0aW9ucyIsIk91dHB1dHMiXSwiZXhwIjoxNzk3ODMzMDQxLCJpc3MiOiJodHRwczovL2FiaS10ZXN0aW5nLWRvam8tYXV0aC1kZW1vLmF6dXJld2Vic2l0ZXMubmV0IiwiYXVkIjoiaHR0cHM6Ly9hYmktdGVzdGluZy1kb2pvLWF1dGgtZGVtby5henVyZXdlYnNpdGVzLm5ldCJ9.hgYkN0kxDiw2lzU3vfURe8g06VeZaNiAh8Kv7tXhvlE"
+        },
+        {
+          "name": "company",
+          "value": "Northwind"
+        },
+        {
+          "name": "__rm_sid__",
+          "value": "1797746638355261"
+        },
+        {
+          "name": "__rm_sid_ts__",
+          "value": "1797746643645"
+        },
+        {
+          "name": "user",
+          "value": "Jane Doe"
+        },
+        {
+          "name": "_lr_id_",
+          "value": "{\"userID\":\"57e3e2f3-cdce-4b13-a71a-62ba5f0b61b3\"}"
+        }
+      ]
+    }
+  ]
+}

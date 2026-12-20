@@ -1,0 +1,51 @@
+﻿import { type Locator, type Page, type Response } from '@playwright/test';
+
+export class OpenCartHomepage {
+  readonly page: Page;
+  readonly demoSection: Locator;
+  readonly heading: Locator;
+  readonly introduction: Locator;
+  readonly storeFrontHeading: Locator;
+  readonly storeFrontLink: Locator;
+  readonly administrationHeading: Locator;
+  readonly administrationLink: Locator;
+  readonly demoCredentials: Locator;
+  readonly documentationLink: Locator;
+
+  constructor(page: Page) {
+    this.page = page;
+    this.demoSection = page.locator("xpath=//*[@id='cms-demo']");
+    this.heading = page.locator("xpath=//*[@id='cms-demo']//h1[normalize-space(.)='OpenCart Demonstration']");
+    this.introduction = page.locator(
+      "xpath=//*[@id='cms-demo']//div[contains(@class, 'container')]/p[1]",
+    );
+    this.storeFrontHeading = page.locator(
+      "xpath=//*[@id='cms-demo']//h2[normalize-space(.)='Store Front']",
+    );
+    this.storeFrontLink = page.locator(
+      "xpath=//*[@id='cms-demo']//a[@href='https://demo.opencart.com/' and normalize-space(.)='VIEW STORE FRONT']",
+    );
+    this.administrationHeading = page.locator(
+      "xpath=//*[@id='cms-demo']//h2[normalize-space(.)='Administration']",
+    );
+    this.administrationLink = page.locator(
+      "xpath=//*[@id='cms-demo']//a[contains(@href, 'demo.opencart.com/') and contains(normalize-space(.), 'VIEW ADMINISTRATION')]",
+    );
+    this.demoCredentials = page.locator(
+      "xpath=//*[@id='cms-demo']//p[contains(normalize-space(.), 'Login & Password: demo')]",
+    );
+    this.documentationLink = page.locator(
+      "xpath=//*[@id='cms-demo']//a[@href='https://docs.opencart.com/']",
+    );
+  }
+
+  async open(): Promise<Response> {
+    const response = await this.page.goto('', { waitUntil: 'domcontentloaded' });
+
+    if (!response) {
+      throw new Error('Navigation to the OpenCart demo page did not return an HTTP response.');
+    }
+
+    return response;
+  }
+}

@@ -1,0 +1,15 @@
+﻿import { expect, test } from '@playwright/test';
+
+test('loads the OpenCart demo page', async ({ page }) => {
+  await page.goto('', { waitUntil: 'domcontentloaded' });
+
+  await expect(page).toHaveTitle(/OpenCart/);
+  expect(new URL(page.url()).searchParams.get('route')).toBe('cms/demo');
+});
+
+test('shows the storefront and administration demos', async ({ page }) => {
+  await page.goto('');
+
+  await expect(page.getByRole('heading', { name: 'Store Front' })).toBeVisible();
+  await expect(page.getByRole('heading', { name: 'Administration' })).toBeVisible();
+});

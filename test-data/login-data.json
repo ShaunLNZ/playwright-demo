@@ -1,0 +1,16 @@
+[
+  {
+    "testName": "Admin login",
+    "userRole": "admin",
+    "username": "ADMIN_USERNAME",
+    "password": "ADMIN_PASSWORD",
+    "companies": ["Northwind", "Contoso", "Adventure Works"]
+},
+  {
+    "testName": "Standard user login",
+    "userRole": "user",
+    "username": "USER_USERNAME",
+    "password": "USER_PASSWORD",
+    "companies": ["Northwind"]
+  }
+]

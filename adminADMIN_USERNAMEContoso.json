@@ -1,0 +1,59 @@
+{
+  "cookies": [
+    {
+      "name": "_lr_hb_-gguljt%2Fdashboard",
+      "value": "{%22heartbeat%22:1797746642115}",
+      "domain": "abi-testing-dojo-demo.azurewebsites.net",
+      "path": "/",
+      "expires": 1797833042,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "_lr_tabs_-gguljt%2Fdashboard",
+      "value": "{%22recordingID%22:%226-01a2920c-cb9d-7124-ae60-62ed5672e118%22%2C%22sessionID%22:0%2C%22lastActivity%22:1797746643568%2C%22hasActivity%22:false%2C%22clearsIdentifiedUser%22:false%2C%22confirmed%22:true}",
+      "domain": "abi-testing-dojo-demo.azurewebsites.net",
+      "path": "/",
+      "expires": 1797833043,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    }
+  ],
+  "origins": [
+    {
+      "origin": "https://abi-testing-dojo-demo.azurewebsites.net",
+      "localStorage": [
+        {
+          "name": "lang",
+          "value": "en"
+        },
+        {
+          "name": "token",
+          "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJodHRwOi8vc2NoZW1hcy54bWxzb2FwLm9yZy93cy8yMDA1LzA1L2lkZW50aXR5L2NsYWltcy9zaWQiOiIyIiwiQ29tcGFueUlkIjoiMiIsIkF1eCI6IjEzTVFHb3VnZDFoUER0SDJLMFhWWUt1ZEV5OHpuekhYejlRMDVmMGNma1dUZDJtSkxWZUJlM1o2R3hGYi82a3BrQ1ZPZ1paWmN0L3NUeGxnK2FrWENKcnpreU5JNUZYRVIrTUF5dz09IiwiVVJMIjoiaHR0cHM6Ly9hYmktdGVzdGluZy1kb2pvLWFyLWRlbW8uYXp1cmV3ZWJzaXRlcy5uZXQvYXBpLyIsImh0dHA6Ly9zY2hlbWFzLm1pY3Jvc29mdC5jb20vd3MvMjAwOC8wNi9pZGVudGl0eS9jbGFpbXMvcm9sZSI6WyJBZG1pbiIsIlN1cGVydmlzb3IiXSwiZXhwIjoxNzk3ODMzMDQxLCJpc3MiOiJodHRwczovL2FiaS10ZXN0aW5nLWRvam8tYXV0aC1kZW1vLmF6dXJld2Vic2l0ZXMubmV0IiwiYXVkIjoiaHR0cHM6Ly9hYmktdGVzdGluZy1kb2pvLWF1dGgtZGVtby5henVyZXdlYnNpdGVzLm5ldCJ9.R8h-UH5qgNoYMOcWE-3YEf4aeT60Pawub5G5zQ_acFA"
+        },
+        {
+          "name": "company",
+          "value": "Contoso"
+        },
+        {
+          "name": "__rm_sid__",
+          "value": "1797746638283854"
+        },
+        {
+          "name": "__rm_sid_ts__",
+          "value": "1797746643417"
+        },
+        {
+          "name": "user",
+          "value": "John Doe"
+        },
+        {
+          "name": "_lr_id_",
+          "value": "{\"userID\":\"d99fb0be-d4fa-432f-9b46-65d4130728a6\"}"
+        }
+      ]
+    }
+  ]
+}

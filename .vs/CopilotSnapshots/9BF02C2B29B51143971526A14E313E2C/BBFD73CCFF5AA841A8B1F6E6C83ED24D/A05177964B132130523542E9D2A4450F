@@ -1,0 +1,17 @@
+﻿import { expect, test } from '@playwright/test';
+import { OpenCartHomepage } from '../src/pages/OpenCartHomepage';
+
+test('OpenCart demo homepage loads', async ({ page }) => {
+  const homePage = new OpenCartHomepage(page);
+  const response = await homePage.open();
+
+  expect(response.status()).toBeLessThan(400);
+  await expect(homePage.heading).toHaveText('OpenCart Demonstration');
+  await expect(homePage.introduction).toBeVisible();
+  await expect(homePage.storeFrontHeading).toBeVisible();
+  await expect(homePage.storeFrontLink).toBeVisible();
+  await expect(homePage.administrationHeading).toBeVisible();
+  await expect(homePage.administrationLink).toBeVisible();
+  await expect(homePage.demoCredentials).toBeVisible();
+  await expect(homePage.documentationLink).toBeVisible();
+});
