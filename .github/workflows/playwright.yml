@@ -4,10 +4,32 @@ on:
     branches: [ main, master ]
   pull_request:
     branches: [ main, master ]
+  workflow_dispatch:
+    inputs:
+      test:
+        description: Test file to run
+        required: true
+        type: choice
+        options:
+          - All tests
+          - auth.setup.ts
+        default: All tests
+      environment:
+        description: Environment to run against
+        required: true
+        type: choice
+        options:
+          - Dev
+          - Test
+          - Staging
+        default: Test
 jobs:
   test:
     timeout-minutes: 60
     runs-on: ubuntu-latest
+    env:
+      TEST_ENV: ${{ inputs.environment || 'Test' }}
+      TEST_SELECTION: ${{ inputs.test || 'All tests' }}
     steps:
     - uses: actions/checkout@v4
     - uses: actions/setup-node@v4
@@ -17,8 +39,13 @@ jobs:
       run: npm ci
     - name: Install Playwright Browsers
       run: npx playwright install --with-deps
-    - name: Run Playwright tests
-      run: npx playwright test
+    - name: Run selected Playwright tests
+      run: |
+        if [ "$TEST_SELECTION" = "All tests" ]; then
+          npx playwright test
+        else
+          npx playwright test "tests/$TEST_SELECTION"
+        fi
     - uses: actions/upload-artifact@v4
       if: ${{ !cancelled() }}
       with:
