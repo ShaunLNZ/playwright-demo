@@ -14,7 +14,7 @@ on:
           - All tests
           - auth.setup.ts
           - dashboard.spec.ts
-        default: All tests
+        default: dashboard.spec.ts
       environment:
         description: Environment to run against
         required: true
@@ -30,7 +30,7 @@ jobs:
     runs-on: ubuntu-latest
     env:
       TEST_ENV: ${{ inputs.environment || 'Test' }}
-      TEST_SELECTION: ${{ inputs.test || 'All tests' }}
+      TEST_SELECTION: ${{ inputs.test || 'dashboard.spec.ts' }}
       ADMIN_USERNAME: ${{ secrets.ADMIN_USERNAME }}
       ADMIN_PASSWORD: ${{ secrets.ADMIN_PASSWORD }}
       USER_USERNAME: ${{ secrets.USER_USERNAME }}

@@ -49,6 +49,12 @@ export default defineConfig({
     testMatch: '**/*auth.setup.ts', // setup tests
   },
     {
+      name: 'dashboard',
+      dependencies: ['setup'],
+      testMatch: '**/*dashboard.spec.ts',
+      use: { ...devices['Desktop Chrome'] },
+    },
+    {
       name: 'chromium',
       dependencies: ['setup'],
       use: { ...devices['Desktop Chrome'] },
