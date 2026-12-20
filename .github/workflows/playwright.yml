@@ -13,6 +13,7 @@ on:
         options:
           - All tests
           - auth.setup.ts
+          - dashboard.spec.ts
         default: All tests
       environment:
         description: Environment to run against
