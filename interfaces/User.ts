@@ -6,4 +6,4 @@ export  interface UserData {
   companies: string[];
 };
 
-export  interface UserDataItems extends Array<UserData>{}
+export type UserDataItems = UserData[];
