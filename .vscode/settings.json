@@ -1,0 +1,6 @@
+{
+    "sonarlint.connectedMode.project": {
+        "connectionId": "shaunthegit",
+        "projectKey": "ShauntheGit_playwright-demo"
+    }
+}

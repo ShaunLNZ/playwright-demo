@@ -41,15 +41,15 @@ jobs:
       with:
         node-version: lts/*
     - name: Install dependencies
-      run: npm ci
+      run: npm ci --ignore-scripts
     - name: Install Playwright Browsers
-      run: npx playwright install --with-deps
+      run: npx --no-install playwright install --with-deps  
     - name: Run selected Playwright tests
       run: |
         if [ "$TEST_SELECTION" = "All tests" ]; then
-          npx playwright test
+          ./node_modules/.bin/playwright test
         else
-          npx playwright test "tests/$TEST_SELECTION"
+          ./node_modules/.bin/playwright test "tests/$TEST_SELECTION"
         fi
     - uses: actions/upload-artifact@v4
       if: ${{ !cancelled() }}
