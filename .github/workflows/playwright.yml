@@ -36,8 +36,8 @@ jobs:
       USER_USERNAME: ${{ secrets.USER_USERNAME }}
       USER_PASSWORD: ${{ secrets.USER_PASSWORD }}
     steps:
-    - uses: actions/checkout@v4
-    - uses: actions/setup-node@v4
+    - uses: actions/checkout@v4.4.0
+    - uses: actions/setup-node@v4.4.0
       with:
         node-version: lts/*
     - name: Install dependencies
@@ -51,7 +51,7 @@ jobs:
         else
           ./node_modules/.bin/playwright test "tests/$TEST_SELECTION"
         fi
-    - uses: actions/upload-artifact@v4
+    - uses: actions/upload-artifact@v4.6.2
       if: ${{ !cancelled() }}
       with:
         name: playwright-report
